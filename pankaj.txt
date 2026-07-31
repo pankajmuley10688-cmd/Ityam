@@ -11,19 +11,4 @@ df
 d
 f
 
-asd
-
-ds
-
-g
-a
-dg
-
-af
-h
-
-adg
-a
-
-
-echo """""""""""""""""""""
+pankaj
