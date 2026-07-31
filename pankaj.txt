@@ -11,4 +11,31 @@ df
 d
 f
 
+<<<<<<< HEAD
 pankaj
+=======
+asd
+
+ds
+
+g
+a
+dg
+
+af
+h
+
+adg
+a
+
+
+echo """""""""""""""""""""
+
+fgagbsdkf,asd
+gadsf
+
+asd
+fds
+fa
+df
+>>>>>>> ityam
